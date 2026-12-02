@@ -1,7 +1,6 @@
 <script>
   import TopicsScreen from './lib/components/TopicsScreen.svelte';
   import Trainer from './lib/components/Trainer.svelte';
-  import AdScreen from './lib/components/AdScreen.svelte';
   import { topics } from './topics/index.js';
 
   let screen = 'topics';
@@ -14,8 +13,8 @@
   function enterDaily() {
     screen = 'daily';
   }
-  function enterAd() {
-    screen = 'ad';
+  function enterDialogue() {
+    screen = 'dialogue';
   }
   function enterPicture() {
     screen = 'picture';
@@ -35,13 +34,17 @@
 
 <div class="lt-app" style="font-family:var(--font-body);color:var(--color-text);background:var(--color-bg)">
   {#if screen === 'topics'}
-    <TopicsScreen onEnter={enterTopic} onDaily={enterDaily} onAd={enterAd} onPicture={enterPicture} onVocab={enterVocab} />
+    <TopicsScreen onEnter={enterTopic} onDaily={enterDaily} onDialogue={enterDialogue} onPicture={enterPicture} onVocab={enterVocab} />
   {:else if screen === 'daily'}
     {#await import('./lib/components/DailyScreen.svelte') then m}
       <svelte:component this={m.default} onBack={goBack} onReview={enterReview} />
     {/await}
   {:else if screen === 'picture'}
     {#await import('./lib/components/PictureScreen.svelte') then m}
+      <svelte:component this={m.default} onBack={goBack} onReview={enterReview} />
+    {/await}
+  {:else if screen === 'dialogue'}
+    {#await import('./lib/components/DialogueScreen.svelte') then m}
       <svelte:component this={m.default} onBack={goBack} onReview={enterReview} />
     {/await}
   {:else if screen === 'vocab'}
@@ -52,8 +55,6 @@
     {#await import('./lib/components/ReviewScreen.svelte') then m}
       <svelte:component this={m.default} onBack={enterVocab} />
     {/await}
-  {:else if screen === 'ad'}
-    <AdScreen onBack={goBack} />
   {:else}
     {#key topicId}
       <Trainer {topic} onBack={goBack} />

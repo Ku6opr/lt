@@ -6,6 +6,7 @@ import { PRONOUNS } from '../data/pronouns.js';
 import { DEM_PRONOUNS } from '../data/demPronouns.js';
 import { PREPS } from '../data/prepositions.js';
 import { LEX_NOUNS, LEX_ADJECTIVES, LEX_VERBS } from '../data/lexicon.js';
+import { REFL_VERBS } from '../data/verbsRefl.js';
 import { DAILY_PHRASES, DAILY_COUNT, DAILY_SYNONYMS } from '../data/dailyPhrases.js';
 import { DAILY_VARIANTS } from '../data/dailyVariants.js';
 import { DAILY_GLOSS } from '../data/dailyGloss.js';
@@ -28,7 +29,9 @@ const PREP_ALSO = { už: ['gen'], po: ['gen', 'acc'] };
 const prepOf = (p) => PREPS[p] || EXTRA_PREPS[p];
 const NOUNS = [...WORDS.map((w) => ({ ...w, gender: ltGender(w) })), ...LEX_NOUNS];
 const ADJS = [...ADJECTIVES, ...LEX_ADJECTIVES];
-const ALL_VERBS = [...VERBS, ...LEX_VERBS];
+const REFL_TOPIC = { pres: 'refl', past: 'refl-past', fut: 'refl-fut' };
+const ALL_VERBS = [...VERBS, ...LEX_VERBS, ...REFL_VERBS.map((v) => ({ ...v, f: v.pres, fA: v.presA, refl: true }))];
+const GLOSS_VERBS = [...VERBS, ...REFL_VERBS];
 
 const accented = (a, plain) => (a && fold(a) === fold(plain) ? a : null);
 
@@ -82,7 +85,7 @@ function resolveSimple(tok) {
     if (tok.t === 'inf') return token('v', v.inf, null, v.inf, null, null, { ref, t: 'inf' });
     const [fk, ak, topic] = need(TENSE[tok.t], 'tense ' + tok.t);
     const text = need(v[fk]?.[tok.p], `${tok.v} ${tok.t} ${tok.p}`);
-    return token('v', text, accented(v[ak]?.[tok.p], text), v.inf, null, topic, { ref, t: tok.t });
+    return token('v', text, accented(v[ak]?.[tok.p], text), v.inf, null, v.refl ? need(REFL_TOPIC[tok.t], 'reflexive tense ' + tok.t) : topic, { ref, t: tok.t });
   }
   if (tok.pr) {
     const p = need(PRONOUNS.find((x) => x.id === tok.pr), 'pronoun ' + tok.pr);
@@ -105,6 +108,10 @@ function withSynonyms(lt) {
     const add = syn.filter((w) => !have.has(w)).map((w) => ({ n: w }));
     return add.length ? { ...tok, alt: [...(tok.alt || []), ...add] } : tok;
   });
+}
+
+export function startsSentence(tokens, k) {
+  return k === 0 || /[.!?]$/.test(tokens[k - 1].after);
 }
 
 export function buildPhrase(src) {
@@ -152,7 +159,7 @@ export function buildPhrase(src) {
     const want = [prepOf(tok.prep).case, ...(PREP_ALSO[tok.prep] || [])];
     if (!head || !want.some((c) => head.c === PREP_CASE[c])) throw new Error('daily: ' + tok.prep + ' governs ' + want.join('/') + ' in ' + p.id);
   });
-  const lt = tokens.map((t) => t.text + t.after).join(' ');
+  const lt = tokens.map((t, k) => (startsSentence(tokens, k) ? t.text.charAt(0).toUpperCase() + t.text.slice(1) : t.text) + t.after).join(' ');
   return {
     id: p.id,
     uk: p.uk,
@@ -165,7 +172,7 @@ export function buildPhrase(src) {
     tokens,
     groups,
     size: tokens.filter((t) => !t.opt).length,
-    lt: lt.charAt(0).toUpperCase() + lt.slice(1) + (p.end || '.')
+    lt: lt + (p.end || '.')
   };
 }
 
@@ -183,7 +190,7 @@ const POS = { n: 'noun', a: 'adj', v: 'verb', pr: 'pron', d: 'pron', num: 'num',
 function packGloss(kind, id) {
   if (kind === 'n') return WORDS.find((x) => x.id === id);
   if (kind === 'a') return ADJECTIVES.find((x) => x.id === id);
-  if (kind === 'v') return VERBS.find((x) => x.id === id);
+  if (kind === 'v') return GLOSS_VERBS.find((x) => x.id === id);
   if (kind === 'prep') return PREPS[id];
   if (kind === 'pr') {
     const p = PRONOUNS.find((x) => x.id === id);
@@ -253,7 +260,7 @@ function nativePatterns(ref, L) {
     if (a) lemmas.push(a[L], a[L + 'M'], a[L + 'F'], a[L + 'N'], a[L + 'Pl']);
   }
   if (kind === 'v') {
-    const v = VERBS.find((x) => (x.id || x.inf) === id);
+    const v = GLOSS_VERBS.find((x) => (x.id || x.inf) === id);
     if (v) {
       lemmas.push(v[L]);
       words.push(v.g?.[L], v.gp?.[L]);

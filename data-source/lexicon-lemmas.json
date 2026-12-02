@@ -119,7 +119,18 @@
   "mojuoti",
   "pilti",
   "pavakarieniauti",
-  "degti"
+  "degti",
+  "prašyti",
+  "apkirpti",
+  "ateiti",
+  "išvykti",
+  "skaudėti",
+  "sustoti",
+  "tikti",
+  "trukti",
+  "išsiųsti",
+  "atsiimti",
+  "pasilikti"
  ],
  "adjectives": [
   "alkanas",
@@ -168,7 +179,8 @@
   "apvalus",
   "kietas",
   "ovalus",
-  "akmeninis"
+  "akmeninis",
+  "labas"
  ],
  "nouns": [
   "mama",
@@ -454,7 +466,28 @@
   "staltiesė",
   "dėžė",
   "prijuostė",
-  "kasytė"
+  "kasytė",
+  "kortelė",
+  "Kaunas",
+  "euras",
+  "grąža",
+  "internetas",
+  "kairė",
+  "dešinė",
+  "liftas",
+  "pagalba",
+  "patarimas",
+  "pusė",
+  "receptas",
+  "rezervacija",
+  "siuntinys",
+  "sloga",
+  "spalva",
+  "temperatūra",
+  "užsienis",
+  "čekis",
+  "Ukraina",
+  "valgis"
  ],
  "refl": [
   "mokytis",

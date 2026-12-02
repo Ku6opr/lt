@@ -3884,5 +3884,243 @@
    "degalaĩs",
    "degaluosè"
   ]
+ },
+ {
+  "lemma": "kortelė",
+  "found": true,
+  "source": "vdu",
+  "gender": "f",
+  "sg": [
+   "kortelė",
+   "kortelės",
+   "kortelei",
+   "kortelę",
+   "kortele",
+   "kortelėje"
+  ],
+  "pl": [
+   "kortelės",
+   "kortelių",
+   "kortelėms",
+   "korteles",
+   "kortelėmis",
+   "kortelėse"
+  ],
+  "sgA": [
+   "kortẽlė",
+   "kortẽlės",
+   "kortẽlei",
+   "kortẽlę",
+   "kortelè",
+   "kortẽlėje"
+  ],
+  "plA": [
+   "kortẽlės",
+   "kortẽlių",
+   "kortẽlėms",
+   "kortelès",
+   "kortẽlėmis",
+   "kortẽlėse"
+  ]
+ },
+ {
+  "lemma": "Kaunas",
+  "found": true,
+  "source": "vdu",
+  "gender": "m",
+  "sg": [
+   "Kaunas",
+   "Kauno",
+   "Kaunui",
+   "Kauną",
+   "Kaunu",
+   "Kaune"
+  ],
+  "pl": [
+   "Kaunai",
+   "Kaunų",
+   "Kaunams",
+   "Kaunus",
+   "Kaunais",
+   "Kaunuose"
+  ],
+  "sgA": [
+   "Kaũnas",
+   "Kaũno",
+   "Kaũnui",
+   "Kaũną",
+   "Kaunù",
+   "Kaunè"
+  ],
+  "plA": [
+   "Kaũnai",
+   "Kaũnų",
+   "Kaũnams",
+   "Kaunùs",
+   "Kaũnais",
+   "Kaũnuose"
+  ]
+ },
+ {
+  "lemma": "internetas",
+  "found": true,
+  "source": "vdu",
+  "gender": "m",
+  "sg": [
+   "internetas",
+   "interneto",
+   "internetui",
+   "internetą",
+   "internetu",
+   "internete"
+  ],
+  "pl": [],
+  "sgA": [
+   "internètas",
+   "internèto",
+   "internètui",
+   "internètą",
+   "internetù",
+   "internetè"
+  ],
+  "plA": []
+ },
+ {
+  "lemma": "receptas",
+  "found": true,
+  "source": "vdu",
+  "gender": "m",
+  "sg": [
+   "receptas",
+   "recepto",
+   "receptui",
+   "receptą",
+   "receptu",
+   "recepte"
+  ],
+  "pl": [
+   "receptai",
+   "receptų",
+   "receptams",
+   "receptus",
+   "receptais",
+   "receptuose"
+  ],
+  "sgA": [
+   "recèptas",
+   "recèpto",
+   "recèptui",
+   "recèptą",
+   "receptù",
+   "receptè"
+  ],
+  "plA": [
+   "recèptai",
+   "recèptų",
+   "recèptams",
+   "receptùs",
+   "recèptais",
+   "recèptuose"
+  ]
+ },
+ {
+  "lemma": "rezervacija",
+  "found": true,
+  "source": "vdu",
+  "gender": "f",
+  "sg": [
+   "rezervacija",
+   "rezervacijos",
+   "rezervacijai",
+   "rezervaciją",
+   "rezervacija",
+   "rezervacijoje"
+  ],
+  "pl": [
+   "rezervacijos",
+   "rezervacijų",
+   "rezervacijoms",
+   "rezervacijas",
+   "rezervacijomis",
+   "rezervacijose"
+  ],
+  "sgA": [
+   "rezervãcija",
+   "rezervãcijos",
+   "rezervãcijai",
+   "rezervãciją",
+   "rezervãcija",
+   "rezervãcijoje"
+  ],
+  "plA": [
+   "rezervãcijos",
+   "rezervãcijų",
+   "rezervãcijoms",
+   "rezervãcijas",
+   "rezervãcijomis",
+   "rezervãcijose"
+  ]
+ },
+ {
+  "lemma": "Ukraina",
+  "found": true,
+  "source": "vdu",
+  "gender": "f",
+  "sg": [
+   "Ukraina",
+   "Ukrainos",
+   "Ukrainai",
+   "Ukrainą",
+   "Ukraina",
+   "Ukrainoje"
+  ],
+  "pl": [],
+  "sgA": [
+   "Ukrainà",
+   "Ukraìnos",
+   "Ukraìnai",
+   "Ukraìną",
+   "Ukrainà",
+   "Ukraìnoje"
+  ],
+  "plA": []
+ },
+ {
+  "lemma": "valgis",
+  "found": true,
+  "source": "vdu",
+  "gender": "m",
+  "sg": [
+   "valgis",
+   "valgio",
+   "valgiui",
+   "valgį",
+   "valgiu",
+   "valgyje"
+  ],
+  "pl": [
+   "valgiai",
+   "valgių",
+   "valgiams",
+   "valgius",
+   "valgiais",
+   "valgiuose"
+  ],
+  "sgA": [
+   "val̃gis",
+   "val̃gio",
+   "val̃giui",
+   "val̃gį",
+   "valgiù",
+   "val̃gyje"
+  ],
+  "plA": [
+   "val̃giai",
+   "val̃gių",
+   "val̃giams",
+   "valgiùs",
+   "val̃giais",
+   "val̃giuose"
+  ]
  }
 ]

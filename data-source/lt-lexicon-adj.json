@@ -2274,5 +2274,83 @@
   "lemma": "akmeninis",
   "found": false,
   "missing": true
+ },
+ {
+  "lemma": "labas",
+  "found": true,
+  "pos": "Adjective",
+  "gloss": "(obsolete) good, correct, suitable, pleasant",
+  "m": {
+   "sg": [
+    "labas",
+    "labo",
+    "labam",
+    "labą",
+    "labu",
+    "labame"
+   ],
+   "pl": [
+    "labi",
+    "labų",
+    "labiems",
+    "labus",
+    "labais",
+    "labuose"
+   ]
+  },
+  "f": {
+   "sg": [
+    "laba",
+    "labos",
+    "labai",
+    "labą",
+    "laba",
+    "laboje"
+   ],
+   "pl": [
+    "labos",
+    "labų",
+    "laboms",
+    "labas",
+    "labomis",
+    "labose"
+   ]
+  },
+  "mA": {
+   "sg": [
+    "lãbas",
+    "lãbo",
+    "labám",
+    "lãbą",
+    "labù",
+    "labamè"
+   ],
+   "pl": [
+    "labì",
+    "labų̃",
+    "labíems",
+    "labùs",
+    "labaĩs",
+    "labuosè"
+   ]
+  },
+  "fA": {
+   "sg": [
+    "labà",
+    "labõs",
+    "lãbai",
+    "lãbą",
+    "labà",
+    "labojè"
+   ],
+   "pl": [
+    "lãbos",
+    "labų̃",
+    "labóms",
+    "labàs",
+    "labomìs",
+    "labosè"
+   ]
+  }
  }
 ]

@@ -3738,5 +3738,515 @@
    "pl1": "vèskime",
    "pl2": "vèskite"
   }
+ },
+ {
+  "lemma": "apkirpti",
+  "found": true,
+  "source": "vdu",
+  "pres": {
+   "sg1": "apkerpu",
+   "sg2": "apkerpi",
+   "p3": "apkerpa",
+   "pl1": "apkerpame",
+   "pl2": "apkerpate"
+  },
+  "presA": {
+   "sg1": "àpkerpu",
+   "sg2": "àpkerpi",
+   "p3": "àpkerpa",
+   "pl1": "àpkerpame",
+   "pl2": "àpkerpate"
+  },
+  "past": {
+   "sg1": "apkirpau",
+   "sg2": "apkirpai",
+   "p3": "apkirpo",
+   "pl1": "apkirpome",
+   "pl2": "apkirpote"
+  },
+  "pastA": {
+   "sg1": "apkirpaũ",
+   "sg2": "apkirpaĩ",
+   "p3": "apkir̃po",
+   "pl1": "apkir̃pome",
+   "pl2": "apkir̃pote"
+  },
+  "fut": {
+   "sg1": "apkirpsiu",
+   "sg2": "apkirpsi",
+   "p3": "apkirps",
+   "pl1": "apkirpsime",
+   "pl2": "apkirpsite"
+  },
+  "futA": {
+   "sg1": "apkir̃psiu",
+   "sg2": "apkir̃psi",
+   "p3": "apkir̃ps",
+   "pl1": "apkir̃psime",
+   "pl2": "apkir̃psite"
+  },
+  "cond": {
+   "sg1": "apkirpčiau",
+   "sg2": "apkirptum",
+   "p3": "apkirptų",
+   "pl1": "apkirptume",
+   "pl2": "apkirptumėte"
+  },
+  "condA": {
+   "sg1": "apkir̃pčiau",
+   "sg2": "apkir̃ptum",
+   "p3": "apkir̃ptų",
+   "pl1": "apkir̃ptume",
+   "pl2": "apkir̃ptumėte"
+  },
+  "habit": {
+   "sg1": "apkirpdavau",
+   "sg2": "apkirpdavai",
+   "p3": "apkirpdavo",
+   "pl1": "apkirpdavome",
+   "pl2": "apkirpdavote"
+  },
+  "habitA": {
+   "sg1": "apkir̃pdavau",
+   "sg2": "apkir̃pdavai",
+   "p3": "apkir̃pdavo",
+   "pl1": "apkir̃pdavome",
+   "pl2": "apkir̃pdavote"
+  },
+  "imp": {
+   "sg2": "apkirpk",
+   "pl1": "apkirpkime",
+   "pl2": "apkirpkite"
+  },
+  "impA": {
+   "sg2": "apkir̃pk",
+   "pl1": "apkir̃pkime",
+   "pl2": "apkir̃pkite"
+  }
+ },
+ {
+  "lemma": "išvykti",
+  "found": true,
+  "source": "vdu",
+  "pres": {
+   "sg1": "išvykstu",
+   "sg2": "išvyksti",
+   "p3": "išvyksta",
+   "pl1": "išvykstame",
+   "pl2": "išvykstate"
+  },
+  "presA": {
+   "sg1": "išvykstù",
+   "sg2": "išvykstì",
+   "p3": "išvỹksta",
+   "pl1": "išvỹkstame",
+   "pl2": "išvỹkstate"
+  },
+  "past": {
+   "sg1": "išvykau",
+   "sg2": "išvykai",
+   "p3": "išvyko",
+   "pl1": "išvykome",
+   "pl2": "išvykote"
+  },
+  "pastA": {
+   "sg1": "išvykaũ",
+   "sg2": "išvykaĩ",
+   "p3": "išvỹko",
+   "pl1": "išvỹkome",
+   "pl2": "išvỹkote"
+  },
+  "fut": {
+   "sg1": "išvyksiu",
+   "sg2": "išvyksi",
+   "p3": "išvyks",
+   "pl1": "išvyksime",
+   "pl2": "išvyksite"
+  },
+  "futA": {
+   "sg1": "išvỹksiu",
+   "sg2": "išvỹksi",
+   "p3": "išvỹks",
+   "pl1": "išvỹksime",
+   "pl2": "išvỹksite"
+  },
+  "cond": {
+   "sg1": "išvykčiau",
+   "sg2": "išvyktum",
+   "p3": "išvyktų",
+   "pl1": "išvyktume",
+   "pl2": "išvyktumėte"
+  },
+  "condA": {
+   "sg1": "išvỹkčiau",
+   "sg2": "išvỹktum",
+   "p3": "išvỹktų",
+   "pl1": "išvỹktume",
+   "pl2": "išvỹktumėte"
+  },
+  "habit": {
+   "sg1": "išvykdavau",
+   "sg2": "išvykdavai",
+   "p3": "išvykdavo",
+   "pl1": "išvykdavome",
+   "pl2": "išvykdavote"
+  },
+  "habitA": {
+   "sg1": "išvỹkdavau",
+   "sg2": "išvỹkdavai",
+   "p3": "išvỹkdavo",
+   "pl1": "išvỹkdavome",
+   "pl2": "išvỹkdavote"
+  },
+  "imp": {
+   "sg2": "išvyk",
+   "pl1": "išvykime",
+   "pl2": "išvykite"
+  },
+  "impA": {
+   "sg2": "išvỹk",
+   "pl1": "išvỹkime",
+   "pl2": "išvỹkite"
+  }
+ },
+ {
+  "lemma": "sustoti",
+  "found": true,
+  "source": "vdu",
+  "pres": {
+   "sg1": "sustoju",
+   "sg2": "sustoji",
+   "p3": "sustoja",
+   "pl1": "sustojame",
+   "pl2": "sustojate"
+  },
+  "presA": {
+   "sg1": "sustóju",
+   "sg2": "sustóji",
+   "p3": "sustója",
+   "pl1": "sustójame",
+   "pl2": "sustójate"
+  },
+  "past": {
+   "sg1": "sustojau",
+   "sg2": "sustojai",
+   "p3": "sustojo",
+   "pl1": "sustojome",
+   "pl2": "sustojote"
+  },
+  "pastA": {
+   "sg1": "sustójau",
+   "sg2": "sustójai",
+   "p3": "sustójo",
+   "pl1": "sustójome",
+   "pl2": "sustójote"
+  },
+  "fut": {
+   "sg1": "sustosiu",
+   "sg2": "sustosi",
+   "p3": "sustos",
+   "pl1": "sustosime",
+   "pl2": "sustosite"
+  },
+  "futA": {
+   "sg1": "sustósiu",
+   "sg2": "sustósi",
+   "p3": "sustõs",
+   "pl1": "sustósime",
+   "pl2": "sustósite"
+  },
+  "cond": {
+   "sg1": "sustočiau",
+   "sg2": "sustotum",
+   "p3": "sustotų",
+   "pl1": "sustotume",
+   "pl2": "sustotumėte"
+  },
+  "condA": {
+   "sg1": "sustóčiau",
+   "sg2": "sustótum",
+   "p3": "sustótų",
+   "pl1": "sustótume",
+   "pl2": "sustótumėte"
+  },
+  "habit": {
+   "sg1": "sustodavau",
+   "sg2": "sustodavai",
+   "p3": "sustodavo",
+   "pl1": "sustodavome",
+   "pl2": "sustodavote"
+  },
+  "habitA": {
+   "sg1": "sustódavau",
+   "sg2": "sustódavai",
+   "p3": "sustódavo",
+   "pl1": "sustódavome",
+   "pl2": "sustódavote"
+  },
+  "imp": {
+   "sg2": "sustok",
+   "pl1": "sustokime",
+   "pl2": "sustokite"
+  },
+  "impA": {
+   "sg2": "sustók",
+   "pl1": "sustókime",
+   "pl2": "sustókite"
+  }
+ },
+ {
+  "lemma": "išsiųsti",
+  "found": true,
+  "source": "vdu",
+  "pres": {
+   "sg1": "išsiunčiu",
+   "sg2": "išsiunti",
+   "p3": "išsiunčia",
+   "pl1": "išsiunčiame",
+   "pl2": "išsiunčiate"
+  },
+  "presA": {
+   "sg1": "išsiunčiù",
+   "sg2": "išsiuntì",
+   "p3": "išsiuñčia",
+   "pl1": "išsiuñčiame",
+   "pl2": "išsiuñčiate"
+  },
+  "past": {
+   "sg1": "išsiunčiau",
+   "sg2": "išsiuntei",
+   "p3": "išsiuntė",
+   "pl1": "išsiuntėme",
+   "pl2": "išsiuntėte"
+  },
+  "pastA": {
+   "sg1": "ìšsiunčiau",
+   "sg2": "ìšsiuntei",
+   "p3": "ìšsiuntė",
+   "pl1": "ìšsiuntėme",
+   "pl2": "ìšsiuntėte"
+  },
+  "fut": {
+   "sg1": "išsiųsiu",
+   "sg2": "išsiųsi",
+   "p3": "išsiųs",
+   "pl1": "išsiųsime",
+   "pl2": "išsiųsite"
+  },
+  "futA": {
+   "sg1": "išsių̃siu",
+   "sg2": "išsių̃si",
+   "p3": "išsių̃s",
+   "pl1": "išsių̃sime",
+   "pl2": "išsių̃site"
+  },
+  "cond": {
+   "sg1": "išsiųsčiau",
+   "sg2": "išsiųstum",
+   "p3": "išsiųstų",
+   "pl1": "išsiųstume",
+   "pl2": "išsiųstumėte"
+  },
+  "condA": {
+   "sg1": "išsių̃sčiau",
+   "sg2": "išsių̃stum",
+   "p3": "išsių̃stų",
+   "pl1": "išsių̃stume",
+   "pl2": "išsių̃stumėte"
+  },
+  "habit": {
+   "sg1": "išsiųsdavau",
+   "sg2": "išsiųsdavai",
+   "p3": "išsiųsdavo",
+   "pl1": "išsiųsdavome",
+   "pl2": "išsiųsdavote"
+  },
+  "habitA": {
+   "sg1": "išsių̃sdavau",
+   "sg2": "išsių̃sdavai",
+   "p3": "išsių̃sdavo",
+   "pl1": "išsių̃sdavome",
+   "pl2": "išsių̃sdavote"
+  },
+  "imp": {
+   "sg2": "išsiųsk",
+   "pl1": "išsiųskime",
+   "pl2": "išsiųskite"
+  },
+  "impA": {
+   "sg2": "išsių̃sk",
+   "pl1": "išsių̃skime",
+   "pl2": "išsių̃skite"
+  }
+ },
+ {
+  "lemma": "atsiimti",
+  "found": true,
+  "source": "vdu",
+  "pres": {
+   "sg1": "atsiimu",
+   "sg2": "atsiimi",
+   "p3": "atsiima",
+   "pl1": "atsiimame",
+   "pl2": "atsiimate"
+  },
+  "presA": {
+   "sg1": "atsìimu",
+   "sg2": "atsìimi",
+   "p3": "atsìima",
+   "pl1": "atsìimame",
+   "pl2": "atsìimate"
+  },
+  "past": {
+   "sg1": "atsiėmiau",
+   "sg2": "atsiėmei",
+   "p3": "atsiėmė",
+   "pl1": "atsiėmėme",
+   "pl2": "atsiėmėte"
+  },
+  "pastA": {
+   "sg1": "atsìėmiau",
+   "sg2": "atsìėmei",
+   "p3": "atsìėmė",
+   "pl1": "atsìėmėme",
+   "pl2": "atsìėmėte"
+  },
+  "fut": {
+   "sg1": "atsiimsiu",
+   "sg2": "atsiimsi",
+   "p3": "atsiims",
+   "pl1": "atsiimsime",
+   "pl2": "atsiimsite"
+  },
+  "futA": {
+   "sg1": "atsiim̃siu",
+   "sg2": "atsiim̃si",
+   "p3": "atsiim̃s",
+   "pl1": "atsiim̃sime",
+   "pl2": "atsiim̃site"
+  },
+  "cond": {
+   "sg1": "atsiimčiau",
+   "sg2": "atsiimtum",
+   "p3": "atsiimtų",
+   "pl1": "atsiimtume",
+   "pl2": "atsiimtumėte"
+  },
+  "condA": {
+   "sg1": "atsiim̃čiau",
+   "sg2": "atsiim̃tum",
+   "p3": "atsiim̃tų",
+   "pl1": "atsiim̃tume",
+   "pl2": "atsiim̃tumėte"
+  },
+  "habit": {
+   "sg1": "atsiimdavau",
+   "sg2": "atsiimdavai",
+   "p3": "atsiimdavo",
+   "pl1": "atsiimdavome",
+   "pl2": "atsiimdavote"
+  },
+  "habitA": {
+   "sg1": "atsiim̃davau",
+   "sg2": "atsiim̃davai",
+   "p3": "atsiim̃davo",
+   "pl1": "atsiim̃davome",
+   "pl2": "atsiim̃davote"
+  },
+  "imp": {
+   "sg2": "atsiimk",
+   "pl1": "atsiimkime",
+   "pl2": "atsiimkite"
+  },
+  "impA": {
+   "sg2": "atsiim̃k",
+   "pl1": "atsiim̃kime",
+   "pl2": "atsiim̃kite"
+  }
+ },
+ {
+  "lemma": "pasilikti",
+  "found": true,
+  "source": "vdu",
+  "pres": {
+   "sg1": "pasilieku",
+   "sg2": "pasilieki",
+   "p3": "pasilieka",
+   "pl1": "pasiliekame",
+   "pl2": "pasiliekate"
+  },
+  "presA": {
+   "sg1": "pasiliekù",
+   "sg2": "pasiliekì",
+   "p3": "pasiliẽka",
+   "pl1": "pasiliẽkame",
+   "pl2": "pasiliẽkate"
+  },
+  "past": {
+   "sg1": "pasilikau",
+   "sg2": "pasilikai",
+   "p3": "pasiliko",
+   "pl1": "pasilikome",
+   "pl2": "pasilikote"
+  },
+  "pastA": {
+   "sg1": "pasilikaũ",
+   "sg2": "pasilikaĩ",
+   "p3": "pasilìko",
+   "pl1": "pasilìkome",
+   "pl2": "pasilìkote"
+  },
+  "fut": {
+   "sg1": "pasiliksiu",
+   "sg2": "pasiliksi",
+   "p3": "pasiliks",
+   "pl1": "pasiliksime",
+   "pl2": "pasiliksite"
+  },
+  "futA": {
+   "sg1": "pasilìksiu",
+   "sg2": "pasilìksi",
+   "p3": "pasilìks",
+   "pl1": "pasilìksime",
+   "pl2": "pasilìksite"
+  },
+  "cond": {
+   "sg1": "pasilikčiau",
+   "sg2": "pasiliktum",
+   "p3": "pasiliktų",
+   "pl1": "pasiliktume",
+   "pl2": "pasiliktumėte"
+  },
+  "condA": {
+   "sg1": "pasilìkčiau",
+   "sg2": "pasilìktum",
+   "p3": "pasilìktų",
+   "pl1": "pasilìktume",
+   "pl2": "pasilìktumėte"
+  },
+  "habit": {
+   "sg1": "pasilikdavau",
+   "sg2": "pasilikdavai",
+   "p3": "pasilikdavo",
+   "pl1": "pasilikdavome",
+   "pl2": "pasilikdavote"
+  },
+  "habitA": {
+   "sg1": "pasilìkdavau",
+   "sg2": "pasilìkdavai",
+   "p3": "pasilìkdavo",
+   "pl1": "pasilìkdavome",
+   "pl2": "pasilìkdavote"
+  },
+  "imp": {
+   "sg2": "pasilik",
+   "pl1": "pasilikime",
+   "pl2": "pasilikite"
+  },
+  "impA": {
+   "sg2": "pasilìk",
+   "pl1": "pasilìkime",
+   "pl2": "pasilìkite"
+  }
  }
 ]

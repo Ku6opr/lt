@@ -4,7 +4,7 @@
   import { lang } from '../stores/lang.js';
   import { UI } from '../i18n/ui.js';
   import { dailyStore, dayKey } from '../stores/daily.js';
-  import { dailyTasks, checkAnswer, hintedWords, nextHint, sourceWords } from '../engine/daily.js';
+  import { dailyTasks, checkAnswer, hintedWords, nextHint, sourceWords, startsSentence } from '../engine/daily.js';
   import { vocab } from '../stores/vocab.js';
   import { simplifyAccent } from '../engine/stem.js';
   import { fold } from '../stores/progress.js';
@@ -195,6 +195,7 @@
   {#if task}
     <div class="card" bind:this={cardEl}>
       {#if hintAt >= 0}<HintButton label={hintLabel} onClick={hint} />{/if}
+      <slot name="line" {task} {revealed} />
       <div class="source">{#each src as c}{c.lead}{#if c.k != null && !revealed}<span class="w" class:on={hinted.includes(c.k)} role="button" tabindex="0" on:mousedown|preventDefault on:click={() => pick(c.k)} on:keydown={(e) => onWordKey(e, c.k)}>{c.core}</span>{:else}{c.core}{/if}{c.trail}{c.space}{/each}</div>
 
       {#if hinted.length}
@@ -227,7 +228,7 @@
           <div class="gloss">
             {#each task.tokens as t, k}
               <span class="tok">
-                <span class="form" class:missed={check.hit[k] === false}>{#if check.hit[k] === 'near'}{#each clusters(k === 0 ? cap(shown(t)) : shown(t)) as c, ci}<span class:typo={ci >= check.typo[k] && ci < check.typo[k] + 2}>{c}</span>{/each}{:else}{k === 0 ? cap(shown(t)) : shown(t)}{/if}{t.after}{k === task.tokens.length - 1 ? task.end : ''}</span>
+                <span class="form" class:missed={check.hit[k] === false}>{#if check.hit[k] === 'near'}{#each clusters(startsSentence(task.tokens, k) ? cap(shown(t)) : shown(t)) as c, ci}<span class:typo={ci >= check.typo[k] && ci < check.typo[k] + 2}>{c}</span>{/each}{:else}{startsSentence(task.tokens, k) ? cap(shown(t)) : shown(t)}{/if}{t.after}{k === task.tokens.length - 1 ? task.end : ''}</span>
                 <span class="lem">{fold(t.lemma) === fold(t.text) ? '' : lemmaShown(t)}</span>
                 <span class="tag">{tagOf(t)}</span>
               </span>

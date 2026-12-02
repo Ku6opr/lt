@@ -11,7 +11,7 @@ export default defineConfig({
       includeAssets: ['icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
       workbox: {
         runtimeCaching: [
-          { urlPattern: /\/ads\/[^/]+\.jpg$/, handler: 'CacheFirst', options: { cacheName: 'lt-ads' } },
+          { urlPattern: /\/dialogues\/[^/]+\.mp3$/, handler: 'CacheFirst', options: { cacheName: 'lt-dialogues', expiration: { maxEntries: 60 } } },
           { urlPattern: /\/pictures\/[^/]+\.jpg$/, handler: 'CacheFirst', options: { cacheName: 'lt-pictures', expiration: { maxEntries: 7 } } }
         ]
       },

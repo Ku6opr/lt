@@ -7231,5 +7231,464 @@
    "pl1": "dèkime",
    "pl2": "dèkite"
   }
+ },
+ {
+  "lemma": "prašyti",
+  "found": true,
+  "pos": "Verb",
+  "gloss": "(transitive) to ask",
+  "pres": {
+   "sg1": "prašau",
+   "sg2": "prašai",
+   "p3": "prašo",
+   "pl1": "prašome",
+   "pl2": "prašote"
+  },
+  "presA": {
+   "sg1": "prašaũ",
+   "sg2": "prašaĩ",
+   "p3": "prãšo",
+   "pl1": "prãšome",
+   "pl2": "prãšote"
+  },
+  "past": {
+   "sg1": "prašiau",
+   "sg2": "prašei",
+   "p3": "prašė",
+   "pl1": "prašėme",
+   "pl2": "prašėte"
+  },
+  "pastA": {
+   "sg1": "prašiaũ",
+   "sg2": "prašeĩ",
+   "p3": "prãšė",
+   "pl1": "prãšėme",
+   "pl2": "prãšėte"
+  },
+  "habit": {
+   "sg1": "prašydavau",
+   "sg2": "prašydavai",
+   "p3": "prašydavo",
+   "pl1": "prašydavome",
+   "pl2": "prašydavote"
+  },
+  "habitA": {
+   "sg1": "prašýdavau",
+   "sg2": "prašýdavai",
+   "p3": "prašýdavo",
+   "pl1": "prašýdavome",
+   "pl2": "prašýdavote"
+  },
+  "fut": {
+   "sg1": "prašysiu",
+   "sg2": "prašysi",
+   "p3": "prašys",
+   "pl1": "prašysime",
+   "pl2": "prašysite"
+  },
+  "futA": {
+   "sg1": "prašýsiu",
+   "sg2": "prašýsi",
+   "p3": "prašỹs",
+   "pl1": "prašýsime",
+   "pl2": "prašýsite"
+  },
+  "cond": {
+   "sg1": "prašyčiau",
+   "sg2": "prašytum",
+   "p3": "prašytų",
+   "pl1": "prašytume",
+   "pl2": "prašytumėte"
+  },
+  "condA": {
+   "sg1": "prašýčiau",
+   "sg2": "prašýtum",
+   "p3": "prašýtų",
+   "pl1": "prašýtume",
+   "pl2": "prašýtumėte"
+  },
+  "imp": {
+   "sg2": "prašyk",
+   "pl1": "prašykime",
+   "pl2": "prašykite"
+  },
+  "impA": {
+   "sg2": "prašýk",
+   "pl1": "prašýkime",
+   "pl2": "prašýkite"
+  }
+ },
+ {
+  "lemma": "apkirpti",
+  "found": false,
+  "missing": true
+ },
+ {
+  "lemma": "ateiti",
+  "found": true,
+  "pos": "Verb",
+  "gloss": "to come, to arrive",
+  "pres": {
+   "sg1": "ateinu",
+   "sg2": "ateini",
+   "p3": "ateina",
+   "pl1": "ateiname",
+   "pl2": "ateinate"
+  },
+  "presA": {
+   "sg1": "ateinù",
+   "sg2": "ateinì",
+   "p3": "ateĩna",
+   "pl1": "ateĩname",
+   "pl2": "ateĩnate"
+  },
+  "past": {
+   "sg1": "atėjau",
+   "sg2": "atėjai",
+   "p3": "atėjo",
+   "pl1": "atėjome",
+   "pl2": "atėjote"
+  },
+  "pastA": {
+   "sg1": "atėjaũ",
+   "sg2": "atėjaĩ",
+   "p3": "atė̃jo",
+   "pl1": "atė̃jome",
+   "pl2": "atė̃jote"
+  },
+  "habit": {
+   "sg1": "ateidavau",
+   "sg2": "ateidavai",
+   "p3": "ateidavo",
+   "pl1": "ateidavome",
+   "pl2": "ateidavote"
+  },
+  "habitA": {
+   "sg1": "ateĩdavau",
+   "sg2": "ateĩdavai",
+   "p3": "ateĩdavo",
+   "pl1": "ateĩdavome",
+   "pl2": "ateĩdavote"
+  },
+  "fut": {
+   "sg1": "ateisiu",
+   "sg2": "ateisi",
+   "p3": "ateis",
+   "pl1": "ateisime",
+   "pl2": "ateisite"
+  },
+  "futA": {
+   "sg1": "ateĩsiu",
+   "sg2": "ateĩsi",
+   "p3": "ateĩs",
+   "pl1": "ateĩsime",
+   "pl2": "ateĩsite"
+  },
+  "cond": {
+   "sg1": "ateičiau",
+   "sg2": "ateitum",
+   "p3": "ateitų",
+   "pl1": "ateitume",
+   "pl2": "ateitumėte"
+  },
+  "condA": {
+   "sg1": "ateĩčiau",
+   "sg2": "ateĩtum",
+   "p3": "ateĩtų",
+   "pl1": "ateĩtume",
+   "pl2": "ateĩtumėte"
+  },
+  "imp": {
+   "sg2": "ateik",
+   "pl1": "ateikime",
+   "pl2": "ateikite"
+  },
+  "impA": {
+   "sg2": "ateĩk",
+   "pl1": "ateĩkime",
+   "pl2": "ateĩkite"
+  }
+ },
+ {
+  "lemma": "išvykti",
+  "found": false,
+  "missing": true
+ },
+ {
+  "lemma": "skaudėti",
+  "found": true,
+  "pos": "Verb",
+  "gloss": "(transitive) to hurt",
+  "pres": {
+   "sg1": "skaudu",
+   "sg2": "skaudi",
+   "p3": "skauda",
+   "pl1": "skaudame",
+   "pl2": "skaudate"
+  },
+  "presA": {
+   "sg1": "skaudu",
+   "sg2": "skaudi",
+   "p3": "skauda",
+   "pl1": "skaudame",
+   "pl2": "skaudate"
+  },
+  "past": {
+   "sg1": "skaudėjau",
+   "sg2": "skaudėjai",
+   "p3": "skaudėjo",
+   "pl1": "skaudėjome",
+   "pl2": "skaudėjote"
+  },
+  "pastA": {
+   "sg1": "skaudėjau",
+   "sg2": "skaudėjai",
+   "p3": "skaudėjo",
+   "pl1": "skaudėjome",
+   "pl2": "skaudėjote"
+  },
+  "habit": {
+   "sg1": "skaudėdavau",
+   "sg2": "skaudėdavai",
+   "p3": "skaudėdavo",
+   "pl1": "skaudėdavome",
+   "pl2": "skaudėdavote"
+  },
+  "habitA": {
+   "sg1": "skaudėdavau",
+   "sg2": "skaudėdavai",
+   "p3": "skaudėdavo",
+   "pl1": "skaudėdavome",
+   "pl2": "skaudėdavote"
+  },
+  "fut": {
+   "sg1": "skaudėsiu",
+   "sg2": "skaudėsi",
+   "p3": "skaudės",
+   "pl1": "skaudėsime",
+   "pl2": "skaudėsite"
+  },
+  "futA": {
+   "sg1": "skaudėsiu",
+   "sg2": "skaudėsi",
+   "p3": "skaudės",
+   "pl1": "skaudėsime",
+   "pl2": "skaudėsite"
+  },
+  "cond": {
+   "sg1": "skaudėčiau",
+   "sg2": "skaudėtum",
+   "p3": "skaudėtų",
+   "pl1": "skaudėtume",
+   "pl2": "skaudėtumėte"
+  },
+  "condA": {
+   "sg1": "skaudėčiau",
+   "sg2": "skaudėtum",
+   "p3": "skaudėtų",
+   "pl1": "skaudėtume",
+   "pl2": "skaudėtumėte"
+  },
+  "imp": {
+   "sg2": "skaudėk",
+   "pl1": "skaudėkime",
+   "pl2": "skaudėkite"
+  },
+  "impA": {
+   "sg2": "skaudėk",
+   "pl1": "skaudėkime",
+   "pl2": "skaudėkite"
+  }
+ },
+ {
+  "lemma": "sustoti",
+  "found": false,
+  "missing": true
+ },
+ {
+  "lemma": "tikti",
+  "found": true,
+  "pos": "Verb",
+  "gloss": "to fit (clarification of this definition is needed)",
+  "pres": {
+   "sg1": "tinku",
+   "sg2": "tinki",
+   "p3": "tinka",
+   "pl1": "tinkame",
+   "pl2": "tinkate"
+  },
+  "presA": {
+   "sg1": "tinkù",
+   "sg2": "tinkì",
+   "p3": "tiñka",
+   "pl1": "tiñkame",
+   "pl2": "tiñkate"
+  },
+  "past": {
+   "sg1": "tikau",
+   "sg2": "tikai",
+   "p3": "tiko",
+   "pl1": "tikome",
+   "pl2": "tikote"
+  },
+  "pastA": {
+   "sg1": "tikaũ",
+   "sg2": "tikaĩ",
+   "p3": "tìko",
+   "pl1": "tìkome",
+   "pl2": "tìkote"
+  },
+  "habit": {
+   "sg1": "tikdavau",
+   "sg2": "tikdavai",
+   "p3": "tikdavo",
+   "pl1": "tikdavome",
+   "pl2": "tikdavote"
+  },
+  "habitA": {
+   "sg1": "tìkdavau",
+   "sg2": "tìkdavai",
+   "p3": "tìkdavo",
+   "pl1": "tìkdavome",
+   "pl2": "tìkdavote"
+  },
+  "fut": {
+   "sg1": "tiksiu",
+   "sg2": "tiksi",
+   "p3": "tiks",
+   "pl1": "tiksime",
+   "pl2": "tiksite"
+  },
+  "futA": {
+   "sg1": "tìksiu",
+   "sg2": "tìksi",
+   "p3": "tìks",
+   "pl1": "tìksime",
+   "pl2": "tìksite"
+  },
+  "cond": {
+   "sg1": "tikčiau",
+   "sg2": "tiktum",
+   "p3": "tiktų",
+   "pl1": "tiktume",
+   "pl2": "tiktumėte"
+  },
+  "condA": {
+   "sg1": "tìkčiau",
+   "sg2": "tìktum",
+   "p3": "tìktų",
+   "pl1": "tìktume",
+   "pl2": "tìktumėte"
+  },
+  "imp": {
+   "sg2": "tik",
+   "pl1": "tikime",
+   "pl2": "tikite"
+  },
+  "impA": {
+   "sg2": "tìk",
+   "pl1": "tìkime",
+   "pl2": "tìkite"
+  }
+ },
+ {
+  "lemma": "trukti",
+  "found": true,
+  "pos": "Verb",
+  "gloss": "(intransitive) to last, continue",
+  "pres": {
+   "sg1": "trunku",
+   "sg2": "trunki",
+   "p3": "trunka",
+   "pl1": "trunkame",
+   "pl2": "trunkate"
+  },
+  "presA": {
+   "sg1": "trunkù",
+   "sg2": "trunkì",
+   "p3": "truñka",
+   "pl1": "truñkame",
+   "pl2": "truñkate"
+  },
+  "past": {
+   "sg1": "trukau",
+   "sg2": "trukai",
+   "p3": "truko",
+   "pl1": "trukome",
+   "pl2": "trukote"
+  },
+  "pastA": {
+   "sg1": "trukaũ",
+   "sg2": "trukaĩ",
+   "p3": "trùko",
+   "pl1": "trùkome",
+   "pl2": "trùkote"
+  },
+  "habit": {
+   "sg1": "trukdavau",
+   "sg2": "trukdavai",
+   "p3": "trukdavo",
+   "pl1": "trukdavome",
+   "pl2": "trukdavote"
+  },
+  "habitA": {
+   "sg1": "trùkdavau",
+   "sg2": "trùkdavai",
+   "p3": "trùkdavo",
+   "pl1": "trùkdavome",
+   "pl2": "trùkdavote"
+  },
+  "fut": {
+   "sg1": "truksiu",
+   "sg2": "truksi",
+   "p3": "truks",
+   "pl1": "truksime",
+   "pl2": "truksite"
+  },
+  "futA": {
+   "sg1": "trùksiu",
+   "sg2": "trùksi",
+   "p3": "trùks",
+   "pl1": "trùksime",
+   "pl2": "trùksite"
+  },
+  "cond": {
+   "sg1": "trukčiau",
+   "sg2": "truktum",
+   "p3": "truktų",
+   "pl1": "truktume",
+   "pl2": "truktumėte"
+  },
+  "condA": {
+   "sg1": "trùkčiau",
+   "sg2": "trùktum",
+   "p3": "trùktų",
+   "pl1": "trùktume",
+   "pl2": "trùktumėte"
+  },
+  "imp": {
+   "sg2": "truk",
+   "pl1": "trukime",
+   "pl2": "trukite"
+  },
+  "impA": {
+   "sg2": "trùk",
+   "pl1": "trùkime",
+   "pl2": "trùkite"
+  }
+ },
+ {
+  "lemma": "išsiųsti",
+  "found": false,
+  "missing": true
+ },
+ {
+  "lemma": "atsiimti",
+  "found": false,
+  "missing": true
+ },
+ {
+  "lemma": "pasilikti",
+  "found": false
  }
 ]

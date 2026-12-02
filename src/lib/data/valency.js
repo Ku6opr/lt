@@ -25,6 +25,18 @@ export const VALENCY = {
   mėgti: 'G inf',
   patikti: 'N',
   pirkti: 'G K N',
+  prašyti: 'K',
+  apkirpti: 'G N',
+  ateiti: 'inf',
+  atsiimti: 'G',
+  išsiųsti: 'G N',
+  išvykti: '',
+  mokytis: 'K inf',
+  pasilikti: 'G',
+  skaudėti: 'N G',
+  sustoti: '',
+  tikti: 'N',
+  trukti: '',
   sėdėti: '',
   stovėti: '',
   susitikti: '',
@@ -145,4 +157,4 @@ export const QUANTIFIERS = { daug: 'K', daugiau: 'K', mažiau: 'K', kiek: 'K', t
 
 export const TIME_NOUNS = new Set(['pirmadienis', 'antradienis', 'trečiadienis', 'ketvirtadienis', 'penktadienis', 'šeštadienis', 'sekmadienis', 'savaitgalis', 'savaitė', 'diena', 'naktis', 'rytas', 'vakaras', 'vidurdienis', 'vasara', 'žiema', 'pavasaris', 'ruduo', 'mėnuo', 'metai', 'valanda', 'minutė', 'sekundė', 'laikas']);
 
-export const PURPOSE_DATIVE = new Set(['pusryčiai', 'pietūs', 'vakarienė', 'gimtadienis', 'šventė', 'Kalėdos', 'Velykos']);
+export const PURPOSE_DATIVE = new Set(['pusryčiai', 'pietūs', 'vakarienė', 'gimtadienis', 'šventė', 'Kalėdos', 'Velykos', 'desertas']);

@@ -219,6 +219,36 @@
    "inf": "vesti",
    "pres3": "veda",
    "past3": "vedė"
+  },
+  {
+   "inf": "apkirpti",
+   "pres3": "apkerpa",
+   "past3": "apkirpo"
+  },
+  {
+   "inf": "išvykti",
+   "pres3": "išvyksta",
+   "past3": "išvyko"
+  },
+  {
+   "inf": "sustoti",
+   "pres3": "sustoja",
+   "past3": "sustojo"
+  },
+  {
+   "inf": "išsiųsti",
+   "pres3": "išsiunčia",
+   "past3": "išsiuntė"
+  },
+  {
+   "inf": "atsiimti",
+   "pres3": "atsiima",
+   "past3": "atsiėmė"
+  },
+  {
+   "inf": "pasilikti",
+   "pres3": "pasilieka",
+   "past3": "pasiliko"
   }
  ],
  "nouns": [
@@ -682,6 +712,34 @@
    "lemma": "degalai",
    "gender": "m",
    "plural": true
+  },
+  {
+   "lemma": "kortelė",
+   "gender": "f"
+  },
+  {
+   "lemma": "Kaunas",
+   "gender": "m"
+  },
+  {
+   "lemma": "internetas",
+   "gender": "m"
+  },
+  {
+   "lemma": "receptas",
+   "gender": "m"
+  },
+  {
+   "lemma": "rezervacija",
+   "gender": "f"
+  },
+  {
+   "lemma": "Ukraina",
+   "gender": "f"
+  },
+  {
+   "lemma": "valgis",
+   "gender": "m"
   }
  ],
  "adjectives": [

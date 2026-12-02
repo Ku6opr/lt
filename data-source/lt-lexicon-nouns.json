@@ -7139,5 +7139,579 @@
   "lemma": "kasytė",
   "found": false,
   "missing": true
+ },
+ {
+  "lemma": "kortelė",
+  "found": false
+ },
+ {
+  "lemma": "Kaunas",
+  "found": false
+ },
+ {
+  "lemma": "euras",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "euro (currency)",
+  "gender": "m",
+  "sg": [
+   "euras",
+   "euro",
+   "eurui",
+   "eurą",
+   "euru",
+   "eure"
+  ],
+  "pl": [
+   "eurai",
+   "eurų",
+   "eurams",
+   "eurus",
+   "eurais",
+   "euruose"
+  ],
+  "sgA": [
+   "eũras",
+   "eũro",
+   "eũrui",
+   "eũrą",
+   "eurù",
+   "eurè"
+  ],
+  "plA": [
+   "eũrai",
+   "eũrų",
+   "eũrams",
+   "eurùs",
+   "eũrais",
+   "eũruose"
+  ],
+  "headword": "eũras m (plural eũrai)&#32;"
+ },
+ {
+  "lemma": "grąža",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "change (cash that should be given back to a payer)",
+  "gender": "f",
+  "sg": [
+   "grąža",
+   "grąžos",
+   "grąžai",
+   "grąžą",
+   "grąža",
+   "grąžoje"
+  ],
+  "pl": [
+   "grąžos",
+   "grąžų",
+   "grąžoms",
+   "grąžas",
+   "grąžomis",
+   "grąžose"
+  ],
+  "sgA": [
+   "grąžà",
+   "grąžõs",
+   "grą̃žai",
+   "grą̃žą",
+   "grąžà",
+   "grąžojè"
+  ],
+  "plA": [
+   "grą̃žos",
+   "grąžų̃",
+   "grąžóms",
+   "grąžàs",
+   "grąžomìs",
+   "grąžosè"
+  ],
+  "headword": "grąžà f (plural grą̃žos)&#32;"
+ },
+ {
+  "lemma": "internetas",
+  "found": false
+ },
+ {
+  "lemma": "kairė",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "left (direction)",
+  "gender": "f",
+  "sg": [
+   "kairė",
+   "kairės",
+   "kairei",
+   "kairę",
+   "kaire",
+   "kairėje"
+  ],
+  "pl": [
+   "kairės",
+   "kairių",
+   "kairėms",
+   "kaires",
+   "kairėmis",
+   "kairėse"
+  ],
+  "sgA": [
+   "kairė̃",
+   "kairė̃s",
+   "kaĩrei",
+   "kaĩrę",
+   "kairè",
+   "kairėjè"
+  ],
+  "plA": [
+   "kaĩrės",
+   "kairių̃",
+   "kairė́ms",
+   "kairès",
+   "kairėmìs",
+   "kairėsè"
+  ],
+  "headword": "kairė̃ f (plural kai̇̃rės)&#32;"
+ },
+ {
+  "lemma": "dešinė",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "right (direction)",
+  "gender": "f",
+  "sg": [
+   "dešinė",
+   "dešinės",
+   "dešinei",
+   "dešinę",
+   "dešine",
+   "dešinėje"
+  ],
+  "pl": [
+   "dešinės",
+   "dešinių",
+   "dešinėms",
+   "dešines",
+   "dešinėmis",
+   "dešinėse"
+  ],
+  "sgA": [
+   "dešinė̃",
+   "dešinė̃s",
+   "dẽšinei",
+   "dẽšinę",
+   "dẽšine",
+   "dešinėjè"
+  ],
+  "plA": [
+   "dẽšinės",
+   "dešinių̃",
+   "dešinė́ms",
+   "dẽšines",
+   "dešinėmìs",
+   "dešinėsè"
+  ],
+  "headword": "dešinė̃ f (plural dẽšinės)&#32;"
+ },
+ {
+  "lemma": "liftas",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "(mechanics) elevator, lift",
+  "gender": "m",
+  "sg": [
+   "liftas",
+   "lifto",
+   "liftui",
+   "liftą",
+   "liftu",
+   "lifte"
+  ],
+  "pl": [
+   "liftai",
+   "liftų",
+   "liftams",
+   "liftus",
+   "liftais",
+   "liftuose"
+  ],
+  "sgA": [
+   "lìftas",
+   "lìfto",
+   "lìftui",
+   "lìftą",
+   "liftù",
+   "liftè"
+  ],
+  "plA": [
+   "lìftai",
+   "lìftų",
+   "lìftams",
+   "liftùs",
+   "lìftais",
+   "lìftuose"
+  ],
+  "headword": "li̇̀ftas m (plural li̇̀ftai)&#32;"
+ },
+ {
+  "lemma": "pagalba",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "help",
+  "gender": "f",
+  "sg": [
+   "pagalba",
+   "pagalbos",
+   "pagalbai",
+   "pagalbą",
+   "pagalba",
+   "pagalboje"
+  ],
+  "pl": [],
+  "sgA": [
+   "pagálba",
+   "pagálbos",
+   "pagálbai",
+   "pagálbą",
+   "pagálba",
+   "pagálboje"
+  ],
+  "plA": [],
+  "headword": "pagálba f (uncountable)&#32;"
+ },
+ {
+  "lemma": "patarimas",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "suggestion, advice",
+  "gender": "m",
+  "sg": [
+   "patarimas",
+   "patarimo",
+   "patarimui",
+   "patarimą",
+   "patarimu",
+   "patarime"
+  ],
+  "pl": [
+   "patarimai",
+   "patarimų",
+   "patarimams",
+   "patarimus",
+   "patarimais",
+   "patarimuose"
+  ],
+  "sgA": [
+   "patarìmas",
+   "patarìmo",
+   "patarìmui",
+   "patarìmą",
+   "patarimù",
+   "patarimè"
+  ],
+  "plA": [
+   "patarìmai",
+   "patarìmų",
+   "patarìmams",
+   "patarimùs",
+   "patarìmais",
+   "patarìmuose"
+  ],
+  "headword": "patari̇̀mas m (plural patari̇̀mai)&#32;"
+ },
+ {
+  "lemma": "pusė",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "half",
+  "gender": "f",
+  "sg": [
+   "pusė",
+   "pusės",
+   "pusei",
+   "pusę",
+   "puse",
+   "pusėje"
+  ],
+  "pl": [
+   "pusės",
+   "pusių",
+   "pusėms",
+   "puses",
+   "pusėmis",
+   "pusėse"
+  ],
+  "sgA": [
+   "pùsė",
+   "pùsės",
+   "pùsei",
+   "pùsę",
+   "pusè",
+   "pùsėje"
+  ],
+  "plA": [
+   "pùsės",
+   "pùsių",
+   "pùsėms",
+   "pusès",
+   "pùsėmis",
+   "pùsėse"
+  ],
+  "headword": "pùsė f (plural pùsės)&#32;"
+ },
+ {
+  "lemma": "receptas",
+  "found": false
+ },
+ {
+  "lemma": "rezervacija",
+  "found": false
+ },
+ {
+  "lemma": "siuntinys",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "a sent package; a shipment; a parcel",
+  "gender": "m",
+  "sg": [
+   "siuntinys",
+   "siuntinio",
+   "siuntiniui",
+   "siuntinį",
+   "siuntiniu",
+   "siuntinyje"
+  ],
+  "pl": [
+   "siuntiniai",
+   "siuntinių",
+   "siuntiniams",
+   "siuntinius",
+   "siuntiniais",
+   "siuntiniuose"
+  ],
+  "sgA": [
+   "siuntinỹs",
+   "siuñtinio",
+   "siuñtiniui",
+   "siuñtinį",
+   "siuñtiniu",
+   "siuntinyjè"
+  ],
+  "plA": [
+   "siuntiniaĩ",
+   "siuntinių̃",
+   "siuntiniáms",
+   "siuñtinius",
+   "siuntiniaĩs",
+   "siuntiniuosè"
+  ],
+  "headword": "siuntinỹs m (plural siuntiniai̇̃)&#32;"
+ },
+ {
+  "lemma": "sloga",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "runny nose, catarrh",
+  "gender": "f",
+  "sg": [
+   "sloga",
+   "slogos",
+   "slogai",
+   "slogą",
+   "sloga",
+   "slogoje"
+  ],
+  "pl": [
+   "slogos",
+   "slogų",
+   "slogoms",
+   "slogas",
+   "slogomis",
+   "slogose"
+  ],
+  "sgA": [
+   "slogà",
+   "slogõs",
+   "slõgai",
+   "slõgą",
+   "slogà",
+   "slogojè"
+  ],
+  "plA": [
+   "slõgos",
+   "slogų̃",
+   "slogóms",
+   "slogàs",
+   "slogomìs",
+   "slogosè"
+  ],
+  "headword": "slogà f (plural slõgos)&#32;"
+ },
+ {
+  "lemma": "spalva",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "colour, color",
+  "gender": "f",
+  "sg": [
+   "spalva",
+   "spalvos",
+   "spalvai",
+   "spalvą",
+   "spalva",
+   "spalvoje"
+  ],
+  "pl": [
+   "spalvos",
+   "spalvų",
+   "spalvoms",
+   "spalvas",
+   "spalvomis",
+   "spalvose"
+  ],
+  "sgA": [
+   "spalvà",
+   "spalvõs",
+   "spal̃vai",
+   "spal̃vą",
+   "spalvà",
+   "spalvojè"
+  ],
+  "plA": [
+   "spal̃vos",
+   "spalvų̃",
+   "spalvóms",
+   "spalvàs",
+   "spalvomìs",
+   "spalvosè"
+  ],
+  "headword": "spalvà f (plural spal̃vos)&#32;"
+ },
+ {
+  "lemma": "temperatūra",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "temperature",
+  "gender": "f",
+  "sg": [
+   "temperatūra",
+   "temperatūros",
+   "temperatūrai",
+   "temperatūrą",
+   "temperatūra",
+   "temperatūroje"
+  ],
+  "pl": [
+   "temperatūros",
+   "temperatūrų",
+   "temperatūroms",
+   "temperatūras",
+   "temperatūromis",
+   "temperatūrose"
+  ],
+  "sgA": [
+   "temperatūrà",
+   "temperatū̃ros",
+   "temperatū̃rai",
+   "temperatū̃rą",
+   "temperatūrà",
+   "temperatū̃roje"
+  ],
+  "plA": [
+   "temperatū̃ros",
+   "temperatū̃rų",
+   "temperatū̃roms",
+   "temperatūràs",
+   "temperatū̃romis",
+   "temperatū̃rose"
+  ],
+  "headword": "temperatūrà f (plural temperatū̃ros)&#32;"
+ },
+ {
+  "lemma": "užsienis",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "any foreign country",
+  "gender": "m",
+  "sg": [
+   "užsienis",
+   "užsienio",
+   "užsieniui",
+   "užsienį",
+   "užsieniu",
+   "užsienyje"
+  ],
+  "pl": [
+   "užsieniai",
+   "užsienių",
+   "užsieniams",
+   "užsienius",
+   "užsieniais",
+   "užsieniuose"
+  ],
+  "sgA": [
+   "ùžsienis",
+   "ùžsienio",
+   "ùžsieniui",
+   "ùžsienį",
+   "ùžsieniu",
+   "ùžsienyje"
+  ],
+  "plA": [
+   "ùžsieniai",
+   "ùžsienių",
+   "ùžsieniams",
+   "ùžsienius",
+   "ùžsieniais",
+   "ùžsieniuose"
+  ],
+  "headword": "ùžsienis m (plural ùžsieniai)&#32;"
+ },
+ {
+  "lemma": "čekis",
+  "found": true,
+  "pos": "Noun",
+  "gloss": "receipt (written acknowledgment)",
+  "gender": "m",
+  "sg": [
+   "čekis",
+   "čekio",
+   "čekiui",
+   "čekį",
+   "čekiu",
+   "čekyje"
+  ],
+  "pl": [
+   "čekiai",
+   "čekių",
+   "čekiams",
+   "čekius",
+   "čekiais",
+   "čekiuose"
+  ],
+  "sgA": [
+   "čèkis",
+   "čèkio",
+   "čèkiui",
+   "čèkį",
+   "čekiù",
+   "čèkyje"
+  ],
+  "plA": [
+   "čèkiai",
+   "čèkių",
+   "čèkiams",
+   "čekiùs",
+   "čèkiais",
+   "čèkiuose"
+  ],
+  "headword": "čèkis m (plural čèkiai)&#32;"
+ },
+ {
+  "lemma": "Ukraina",
+  "found": false
+ },
+ {
+  "lemma": "valgis",
+  "found": false
  }
 ]

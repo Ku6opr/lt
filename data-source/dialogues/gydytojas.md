@@ -1,0 +1,14 @@
+# gydytojas — source notes
+
+Tatoeba links: `https://tatoeba.org/en/sentences/show/<id>`. All `q.lt` words pass VDU (`check-dialogues.mjs`).
+
+1. q «Laba diena. Ką jums skauda?» — Tatoeba #2157229 «Ką tau skauda?». Answer «Man skauda galvą ir gerklę» — en.wiktionary skaudėti (https://en.wiktionary.org/wiki/skaudėti) «Man skauda galvą»; Tatoeba #1673195-cluster: «Man skauda galvą.», «Tau skauda galvą?» (acc); nominative also attested: «Jam skauda galva.», «Skauda nugara.» (Tatoeba search "skauda") → alt `c:'V'`.
+2. q «Kiek laiko jau sergate?» — Tatoeba #13438040 «Kiek laiko jūs sirgote?». Answer «Sergu jau tris dienas» — Tatoeba #8427869 «Lijo tris dienas.», #10726923 «Tomas tris dienas nevalgė.» (acc of duration); #13489749 «Jis jau savaitę kosėja.».
+3. q «Ar turite temperatūros?» — Tatoeba #13043802 «Tu turi temperatūros.». Answer «Taip, vakar buvo aukšta temperatūra» — Tatoeba #13216032 «Labai aukšta temperatūra.».
+4. q «Ar kosėjate?» — Tatoeba #13489749 «Jis jau savaitę kosėja.», #12341679 «Aš visą laiką kosėju.». Answer «Taip, ypač naktį» — https://finonamai.lt/informacija/nuo-sauso-oro-kambari-gali-vaikas-kosti-ir-uzkimes-but/ «kosulio priepuoliai užpuola naktimis, ypač ankstyvais paryčiais» (ypač + time adverbial; naktimis → alt `In pl`); Tatoeba #10086600 «Praėjusią naktį buvo ypač šalta.».
+5. q «Ar vartojate kokius nors vaistus?» — Tatoeba #13359885 «Ar jūs vartojate alkoholį?», #2608017 «Aš vartoju vitaminus.». Answer «Ne, geriu arbatą su medumi» — Tatoeba #12214442 «Aš išgėriau puoduką arbatos su medumi.» (partitive arbatos → alt `K`).
+6. q «Atidarykite burną. Gerklė labai raudona.» — Tatoeba #1659924 «Atidaryk burną!». Answer «Ar man reikia vaistų?» — Wikivoyage Lithuanian phrasebook (https://en.wikivoyage.org/wiki/Lithuanian_phrasebook) «Man reikia daktaro pagalbos», «…vaistų nuo peršalimo» (reikėti + dat + gen).
+7. q «Taip. Gerkite šias tabletes tris kartus per dieną.» — Tatoeba #12423064 «Gerk savo vaistus.», #10473428 «Išgerk vaistus.». Answer «Prieš valgį ar po valgio?» — Tatoeba #2045546 «Nusiplauk rankas prieš valgį.», #1666706 «Aš valausi dantis po valgio.».
+8. q «Po valgio. Ir daug ilsėkitės.» — Tatoeba #7946848 «Ilsėkitės!». Answer «Supratau. Ar galiu eiti į darbą?» — Tatoeba #12841192 «Supratau.», #13406118 «Aš eisiu į darbą.», #13657792 «Ar galima eiti?».
+9. q «Ne, savaitę pabūkite namie. Ateikite kitą pirmadienį.» — Tatoeba #11387252 «Pabūkite namie.», #4043650 «…ateiti kitą pirmadienį…». Answer «Gerai. Ar galima ryte?» — Tatoeba #13657792 «Ar galima eiti?», #13353564 «Ar galima paklausti?»; ryte/rytą — loc/acc of rytas as time adverbial (alt `G`) — not corpus-checked, standard.
+10. q «Taip, devintą valandą. Greitai pasveikite!» — Tatoeba #11583721 «Muziejus atidaromas devintą valandą.», #1607754 «Greitai pasveikite!». Answer «Labai ačiū. Viso gero!» — same as kavine-10 / Wikivoyage greetings.

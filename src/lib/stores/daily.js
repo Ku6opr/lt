@@ -30,6 +30,7 @@ export const dailyStore = dayStore('lt-daily-v1');
 export const daily = dailyStore.state;
 export const { completeDay, saveSession, addHinted } = dailyStore;
 export const pictureStore = dayStore('lt-pictures-v1');
+export const dialogueStore = dayStore('lt-dialogues-v1');
 
 function shift(base, n) {
   return new Date(base.getFullYear(), base.getMonth(), base.getDate() + n);

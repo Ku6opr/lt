@@ -8,6 +8,7 @@
   import { dueRefs, makeCard, checkCard, recalled, moveOf, seenBefore } from '../engine/review.js';
   import { REVIEW_SESSION } from '../data/review.js';
   import { simplifyAccent } from '../engine/stem.js';
+  import { startsSentence } from '../engine/daily.js';
   import HintButton from './HintButton.svelte';
 
   export let onBack;
@@ -37,7 +38,7 @@
   const lemmaShown = (c) => simplifyAccent(c.lemmaA || c.lemma);
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const clusters = (s) => s.normalize('NFD').match(/[^̀-ͯ][̀-ͯ]*/g).map((c) => c.normalize('NFC'));
-  const word = (p, j) => (j === 0 ? cap(shown(p.tokens[j])) : shown(p.tokens[j]));
+  const word = (p, j) => (startsSentence(p.tokens, j) ? cap(shown(p.tokens[j])) : shown(p.tokens[j]));
   const tail = (p, j) => p.tokens[j].after + (j === p.tokens.length - 1 ? p.end : '');
 
   function start() {
